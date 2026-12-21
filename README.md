@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 2.2.0**
+**Latest signed update · 2.3.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v2.2.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v2.3.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
