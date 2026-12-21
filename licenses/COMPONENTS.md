@@ -1,4 +1,4 @@
-# Components in DS Light 2.0.0
+# Components in DS Light 2.1.0
 
 Windows x86-64 local build. The cores were acquired from the [Libretro Windows build service](https://buildbot.libretro.com/nightly/windows/x86_64/latest/) on December 12, 2026. Both standard DLLs are dated December 11, 2026. They are used unchanged.
 

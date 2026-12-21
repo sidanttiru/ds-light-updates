@@ -1,4 +1,4 @@
-# DS Light 2.0.0 for Windows x64
+# DS Light 2.1.0 for Windows x64
 
 [Download DS Light Setup](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe)
 
@@ -21,7 +21,7 @@ download folder in PowerShell and check that both hashes match.
 
     Get-FileHash -Algorithm SHA256 -LiteralPath .\DS-Light-Setup.exe
 
-    0769ea312604cbd5123e16cab9b139306e81c51eab2478007d32f53816e42f7a
+    cf7991afaaab7fce7c6a84c65cca38c2bddf4f6f0b87c7025a7188934ff3c8d7
 
 ## Third-party software
 
