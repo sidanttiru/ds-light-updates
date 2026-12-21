@@ -1,15 +1,22 @@
 # DS Light for Windows
 
-**Latest signed update · 1.9.0**
+**Latest signed update · 2.0.0**
 
+[Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
+
+For a first installation, run DS-Light-Setup.exe and choose **Install**.
+Setup checks the signed release before creating your desktop shortcut.
+The installer has no Windows Authenticode certificate. Windows may show an
+unknown publisher warning. Use the official link above.
+
+Already installed? Use the in-app updater.
 Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v1.9.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v2.0.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
-with the matching runtime. To install for the first time or move from an earlier
-release, use the Windows starter ZIP from the developer.
+with the matching runtime. For an earlier release, use DS Light Setup.
 
 The desktop app automatically installs and updates the optional 3DS engine
 when **3DS CPU warm-up** is set to **Auto** or **On**. The signed player
