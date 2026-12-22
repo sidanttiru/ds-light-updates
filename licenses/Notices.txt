@@ -1,0 +1,27 @@
+DS Light 3.2.1 for Apple Silicon • Preview
+This build requires macOS 14 or newer. Use your own games.
+The app uses AppKit and Core Animation, and links local libretro engines.
+
+Unmodified native engine downloads from Libretro on 22 December 2026
+https://buildbot.libretro.com/nightly/apple/osx/arm64/latest/
+The macOS bundle uses local ad-hoc code signatures.
+
+melonDS DS 1.4.0
+https://github.com/JesseTG/melonds-ds/tree/f394adbacb5722ee97c1b37c8064da9a25818310
+Original dylib SHA-256 81ac8a8d0dd97dcea99839c0587b18a2cf42a593e4cb1a59f2b0b7ae7af71852
+See melonDS-DS.txt.
+
+Azahar 2127.1.1
+https://github.com/azahar-emu/azahar/tree/5f885223e336d9059835cc37255a3999f7dcb042
+Original dylib SHA-256 75e056a6dfaf3b920004919e21c7fde652d8cea7bae0db3de694fe89c51d1e63
+See Azahar.txt.
+
+libretro header
+https://github.com/libretro/libretro-common/blob/ae22debd425c33fe355ac2e51d9a140d7e8b3fa6/include/libretro.h
+See libretro.txt.
+
+Corresponding engine sources and build information
+https://github.com/sidanttiru/ds-light-updates/tree/macos-arm64-v3.2.1/Engine%20sources
+
+The menu recording and optional game artwork are separate from the engine licenses.
+No games, firmware, commercial game artwork or user data are bundled.
