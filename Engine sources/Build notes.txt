@@ -1,4 +1,4 @@
-DS Light 3.2.1 Apple Silicon preview
+DS Light 3.2.2 Apple Silicon preview
 
 The app bundles the unmodified upstream macOS arm64 Libretro cores listed in
 licenses/Notices.txt with local ad-hoc signatures. The pre-signing hashes
@@ -43,3 +43,8 @@ with compiler, dependencies, Git metadata and signatures.
 The archives omit local Git databases. For Git metadata, check out the
 upstream projects at the listed revisions and use git submodule update
 --init --recursive in Azahar.
+
+MoltenVK is a separate graphics library. Its release source is available from
+https://github.com/KhronosGroup/MoltenVK/tree/v1.4.2
+See licenses/MoltenVK.txt for the Apache 2.0 license. DS Light uses the arm64
+slice of the public upstream macOS library, signed locally.

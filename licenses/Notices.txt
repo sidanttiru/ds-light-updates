@@ -1,4 +1,4 @@
-DS Light 3.2.1 for Apple Silicon • Preview
+DS Light 3.2.2 for Apple Silicon • Preview
 This build requires macOS 14 or newer. Use your own games.
 The app uses AppKit and Core Animation, and links local libretro engines.
 
@@ -20,8 +20,14 @@ libretro header
 https://github.com/libretro/libretro-common/blob/ae22debd425c33fe355ac2e51d9a140d7e8b3fa6/include/libretro.h
 See libretro.txt.
 
+3DS graphics on Apple Silicon
+MoltenVK 1.4.2 from The Khronos Group, Apache License 2.0
+https://github.com/KhronosGroup/MoltenVK/releases/tag/v1.4.2
+The macOS library is thinned to arm64 and signed locally.
+See MoltenVK.txt and libretro_vulkan.txt for license terms.
+
 Corresponding engine sources and build information
-https://github.com/sidanttiru/ds-light-updates/tree/macos-arm64-v3.2.1/Engine%20sources
+https://github.com/sidanttiru/ds-light-updates/tree/macos-arm64-v3.2.2/Engine%20sources
 
 The menu recording and optional game artwork are separate from the engine licenses.
 No games, firmware, commercial game artwork or user data are bundled.
