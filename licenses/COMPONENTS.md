@@ -33,3 +33,31 @@ The Windows starter ZIP includes third-party engine sources and build notes unde
 | Flycast 2.7 Windows x64 ZIP | `7edf489ba6b3053703a18ce8233767eb71a2d89e4bda0421b312c2167a739161` |
 | Flycast 2.7 executable | `f41c1a4243274caf9a183114bd610407835521a011a48b18326e5e957e6f4e6b` |
 | [Flycast 2.6](https://github.com/flyinghead/flycast/tree/v2.6) executable, existing offline fallback only | `03cc45af93e2ccc40a65629b9770b759a045a41fd01bcfe8a8b17ea8d2b7c850` |
+
+## SameBoy 1.0.5
+
+The Windows player incorporates the [SameBoy core](https://github.com/LIJI32/SameBoy/tree/v1.0.5/Core)
+and the upstream [replacement boot programs](https://github.com/LIJI32/SameBoy/releases/tag/v1.0.5)
+for Game Boy and Game Boy Color. Updates arrive in the signed DS Light player.
+
+Expat License
+
+Copyright (c) 2015-2026 Lior Halphon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
