@@ -1,4 +1,4 @@
-# Components in DS Light 2.1.0
+# DS Light components
 
 Windows x86-64 local build. The cores were acquired from the [Libretro Windows build service](https://buildbot.libretro.com/nightly/windows/x86_64/latest/) on December 12, 2026. Both standard DLLs are dated December 11, 2026. They are used unchanged.
 
@@ -23,3 +23,13 @@ The current engine has SHA-256 `ef22f47d91ab1dd8be2e6b3a740aeff1c091e2d9d36c886f
 The public update contains the host, documentation, notices and signed manifest. DS Light verifies the installed update helpers, standard engines, SDL and artwork before reusing them. The optional local engine stays separate. A full migration bundle can also supply the two update helpers.
 
 The Windows starter ZIP includes third-party engine sources and build notes under `Engine sources`. The regular desktop install copies only the runtime and its notices. The optional engine is distributed separately under its own tag on the public update feed.
+
+## Optional Dreamcast application
+
+[Flycast](https://github.com/flyinghead/flycast) runs as a separate, unmodified application. The installer, updates and public feed contain no Flycast binary. At your request DS Light downloads the [Windows x64 release](https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-win64-2.7.zip) from Flycast's GitHub repository. See the [upstream GPL v2 license](https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/LICENSE), [v2.7 sources and dependencies](https://github.com/flyinghead/flycast/tree/5aa091fde632fb332c8d8c34e280d62dc951954c) and [build instructions](https://github.com/flyinghead/flycast/wiki).
+
+| Verified file | SHA-256 |
+| --- | --- |
+| Flycast 2.7 Windows x64 ZIP | `7edf489ba6b3053703a18ce8233767eb71a2d89e4bda0421b312c2167a739161` |
+| Flycast 2.7 executable | `f41c1a4243274caf9a183114bd610407835521a011a48b18326e5e957e6f4e6b` |
+| [Flycast 2.6](https://github.com/flyinghead/flycast/tree/v2.6) executable, existing offline fallback only | `03cc45af93e2ccc40a65629b9770b759a045a41fd01bcfe8a8b17ea8d2b7c850` |

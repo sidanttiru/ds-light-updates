@@ -1,4 +1,4 @@
-# DS Light 4.1.0 for Windows x64
+# DS Light 4.2.0 for Windows x64
 
 [Download DS Light Setup](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe)
 
@@ -21,7 +21,7 @@ download folder in PowerShell and check that both hashes match.
 
     Get-FileHash -Algorithm SHA256 -LiteralPath .\DS-Light-Setup.exe
 
-    3bc76fdf6c4e179527faf47dc284ab7ab7f88947fcaaf6f643cfaf89daa55ea7
+    514e9a222e46fbbb1089f0cced3024e01c1c2b66d90d03d419023574c5b0ba97
 
 ## Third-party software
 
@@ -32,3 +32,8 @@ notes](sources) describe those upstream builds. The build notes were prepared fo
 the first starter using these same two binaries. [Components, binary hashes and
 license notices](licenses/COMPONENTS.md) include a separate link for the optional
 3DS engine and its corresponding source.
+
+Dreamcast is optional. In **Dreamcast → Settings**, choose **Download** to get
+the separate [Flycast application](https://github.com/flyinghead/flycast/releases/tag/v2.7)
+directly from its publisher. The installed player will keep it up to date
+with approved versions until you remove it.
