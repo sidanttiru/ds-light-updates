@@ -24,6 +24,10 @@ The public update contains the host, documentation, notices and signed manifest.
 
 The Windows starter ZIP includes third-party engine sources and build notes under `Engine sources`. The regular desktop install copies only the runtime and its notices. The optional engine is distributed separately under its own tag on the public update feed.
 
+## Optional GameCube application
+
+DS Light starts the unmodified [Dolphin 2612 Windows x64 release](https://dolphin-emu.org/download/release/2612/) as a separate program using its documented command line. It is downloaded from Dolphin on request. The DS Light installer and updater do not contain Dolphin. The [official archive](https://dl.dolphin-emu.org/releases/2612/dolphin-2612-x64.7z) has SHA-256 `fc5a702ef369a822cd29c61e114ee36499ad747fe7acdc439bc2a907e890f5ad`. The [Dolphin source and build instructions](https://github.com/dolphin-emu/dolphin/tree/66e461847b41a53e2d8804d6672d61c356ea96af) describe this revision. See [COPYING](https://github.com/dolphin-emu/dolphin/blob/66e461847b41a53e2d8804d6672d61c356ea96af/COPYING) and the Licenses folder supplied with the application for its terms and component credits.
+
 ## Optional Dreamcast application
 
 [Flycast](https://github.com/flyinghead/flycast) runs as a separate, unmodified application. The installer, updates and public feed contain no Flycast binary. At your request DS Light downloads the [Windows x64 release](https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-win64-2.7.zip) from Flycast's GitHub repository. See the [upstream GPL v2 license](https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/LICENSE), [v2.7 sources and dependencies](https://github.com/flyinghead/flycast/tree/5aa091fde632fb332c8d8c34e280d62dc951954c) and [build instructions](https://github.com/flyinghead/flycast/wiki).
