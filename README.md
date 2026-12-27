@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 4.5.0**
+**Latest signed update · 4.6.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v4.5.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v4.6.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
@@ -29,7 +29,7 @@ Dreamcast uses a separate [Flycast application](https://github.com/flyinghead/fl
 Choose **Dreamcast → Settings → Download** to get it directly from Flycast.
 DS Light checks approved versions automatically after setup. Removing Flycast stops these checks.
 
-For GameCube, press **F7** and choose **GameCube → Options → Install Dolphin**.
+Press **F7** and choose **GameCube → Options** or **Wii → Wii settings** to install Dolphin.
 The signed player checks the [Dolphin 2612 Windows release](https://dolphin-emu.org/download/release/2612/)
-before launching it with its own settings and memory cards. Removing it stops automatic maintenance.
+before launching it with separate settings and saves for each system. Removing it affects both systems and stops automatic maintenance.
 Windows must support 7z extraction and have the Visual C++ v14 x64 runtime.
