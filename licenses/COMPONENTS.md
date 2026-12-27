@@ -16,9 +16,9 @@ Windows x86-64 local build. The cores were acquired from the [Libretro Windows b
 
 ## Optional 3DS engine
 
-The accelerated variant is built separately from [Azahar 2127.1](https://github.com/azahar-emu/azahar/tree/b354888d38e94d3d0df487ffa8be5759b1741ff4) with Dynarmic at `a46601580d5512d324104f985b5f0209dc980ddc`. [Download the engine and corresponding modified source, build instructions and licenses](https://github.com/sidanttiru/ds-light-updates/tree/azahar-ef22f47d91ab1dd8be2e6b3a740aeff1c091e2d9d36c886f9a3d5791c16cf89e). See Azahar.txt for the upstream license.
+The accelerated variant is built separately from [Azahar 2127.1](https://github.com/azahar-emu/azahar/tree/b354888d38e94d3d0df487ffa8be5759b1741ff4) with Dynarmic at `a46601580d5512d324104f985b5f0209dc980ddc`. [Download the engine and corresponding modified source, build instructions and licenses](https://github.com/sidanttiru/ds-light-updates/tree/azahar-e1484b9a42cd18824294f284e9c7b670b4da6dfb972e3f50e28f956a20fe71f4). See Azahar.txt for the upstream license.
 
-The current engine has SHA-256 `ef22f47d91ab1dd8be2e6b3a740aeff1c091e2d9d36c886f9a3d5791c16cf89e`. The player also recognizes `84f03a1e8031d3d82563047af90095f93cecbdecea9697ce4c1f05edc3873564` and `914f2825230e075457b4060697aefa6db368511798881cfa8a2e62b3a7e309a5`. An explicit local source build can pin its own output instead.
+The current engine has SHA-256 `e1484b9a42cd18824294f284e9c7b670b4da6dfb972e3f50e28f956a20fe71f4`. It reclaims unused memory tables and removes duplicate scheduled cheat callbacks when resuming older sessions. The player also recognizes `ef22f47d91ab1dd8be2e6b3a740aeff1c091e2d9d36c886f9a3d5791c16cf89e`, `84f03a1e8031d3d82563047af90095f93cecbdecea9697ce4c1f05edc3873564` and `914f2825230e075457b4060697aefa6db368511798881cfa8a2e62b3a7e309a5`. An explicit local source build can pin its own output instead.
 
 The public update contains the host, documentation, notices and signed manifest. DS Light verifies the installed update helpers, standard engines, SDL and artwork before reusing them. The optional local engine stays separate. A full migration bundle can also supply the two update helpers.
 
