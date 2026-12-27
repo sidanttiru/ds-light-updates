@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 4.9.0**
+**Latest signed update · 5.0.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,14 +14,14 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v4.9.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.0.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
 The desktop app automatically installs and updates the optional 3DS engine
 when **3DS CPU warm-up** is set to **Auto** or **On**. The signed player
 verifies the 29.3 MiB download before installation. Use **Off** to disable it.
-The [Azahar engine and corresponding source](https://github.com/sidanttiru/ds-light-updates/tree/azahar-ef22f47d91ab1dd8be2e6b3a740aeff1c091e2d9d36c886f9a3d5791c16cf89e)
+The [Azahar engine and corresponding source](https://github.com/sidanttiru/ds-light-updates/tree/azahar-e1484b9a42cd18824294f284e9c7b670b4da6dfb972e3f50e28f956a20fe71f4)
 are available under a separate tag. GitHub's Download ZIP option does not
 install the emulator.
 
@@ -45,3 +45,25 @@ Press **F7** and choose **GameCube → Options** or **Wii → Wii settings** to 
 The signed player checks the [Dolphin 2612 Windows release](https://dolphin-emu.org/download/release/2612/)
 before launching it with separate settings and saves for each system. Removing it affects both systems and stops automatic maintenance.
 Windows must support 7z extraction and have the Visual C++ v14 x64 runtime.
+
+## Supported systems and controls
+
+On Windows x64, press **F7** in the library to switch systems. Included engines work offline after setup. Optional engines need a one-time install. GameCube and Wii share a single Dolphin installation across players. Removing it affects both systems and leaves saves in place.
+
+| System | Windows x64 engine | Gameplay controls | Progress |
+| --- | --- | --- | --- |
+| Nintendo DS | melonDS DS, included | Keyboard or gamepad, mouse or mapped stylus | In-game saves, resume and slots |
+| Nintendo 3DS | Azahar, included with optional CPU warm-up | Keyboard or gamepad, mouse or mapped stylus, supported motion sensors | In-game saves, resume and slots |
+| Game Boy | SameBoy, included | Keyboard or gamepad | Cartridge saves and suspend |
+| Game Boy Color | SameBoy, included | Keyboard or gamepad | Cartridge saves and suspend |
+| Game Boy Advance | mGBA, included | Keyboard or gamepad, supported tilt and light controls | Cartridge saves and suspend |
+| NES / Famicom | TetaNES, included | Keyboard or gamepads, up to two players | Cartridge saves and suspend |
+| SNES / Super Famicom | Snes9x 1.63, included for personal, non-commercial use | Keyboard or gamepads, up to two players | Cartridge saves and suspend |
+| Nintendo 64 | RetroArch and Mupen64Plus-Next, optional | Keyboard or up to four gamepads | Cartridge saves and Controller Paks |
+| Dreamcast | Flycast, optional | Keyboard or gamepad | Shared VMU A1 per player |
+| GameCube | Dolphin, optional | Keyboard or up to four gamepads | Regional memory cards |
+| Wii | Dolphin, optional | Keyboard, mouse, gamepad or compatible Wii Remote, up to two players | Wii disc saves |
+
+**Apple Silicon preview 3.2.2** requires macOS 14 or later. It includes melonDS DS for Nintendo DS and Azahar with Metal graphics for Nintendo 3DS. Both support keyboard, gamepad, a mouse or trackpad for touch, in-game saves and session resume. Use **Help → Controls** for shortcuts. Replace the app manually to update. The other systems above are Windows-only.
+
+Bring compatible games of your own. Save in-game before switching engines or versions. Game compatibility, rumble, motion, physical controllers and audio output depend on the game and hardware. Automated tests use diagnostic games and simulated controllers. They do not certify every title or device.
