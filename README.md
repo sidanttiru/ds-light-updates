@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 4.6.0**
+**Latest signed update · 4.7.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v4.6.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v4.7.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
@@ -24,6 +24,9 @@ verifies the 29.3 MiB download before installation. Use **Off** to disable it.
 The [Azahar engine and corresponding source](https://github.com/sidanttiru/ds-light-updates/tree/azahar-ef22f47d91ab1dd8be2e6b3a740aeff1c091e2d9d36c886f9a3d5791c16cf89e)
 are available under a separate tag. GitHub's Download ZIP option does not
 install the emulator.
+
+Press **F7** and choose **NES / Famicom** to play supported iNES and NES 2.0 cartridges.
+The built-in engine updates with the Windows player. Use **F9** for local multiplayer and video settings.
 
 Dreamcast uses a separate [Flycast application](https://github.com/flyinghead/flycast/releases/tag/v2.7).
 Choose **Dreamcast → Settings → Download** to get it directly from Flycast.
