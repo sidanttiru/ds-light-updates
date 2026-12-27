@@ -472,3 +472,137 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## NES provider
+
+Windows x86-64 includes the unmodified [TetaNES core 1.0.0](https://github.com/lukexor/tetanes/tree/515b40f50af02a0399aac0efc02f86c80e7bf015/tetanes-core) under the MIT license. The [source archive](https://static.crates.io/crates/tetanes-core/tetanes-core-1.0.0.crate) has SHA-256 `36cc59c9090c75eb9fe4e80c8e7148143d4a2d2c3139af85627f25da2f46b38b`. Only the core is linked into the Windows player. The graphical TetaNES application is separate.
+
+### Mozilla Public License 2.0
+
+The unmodified **option-ext 0.2.0** component is available under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/). [Download its complete corresponding source and license at no charge](https://static.crates.io/crates/option-ext/option-ext-0.2.0.crate). The source archive has SHA-256 `04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d`. Your rights under that license apply to the covered files.
+
+### MIT license
+
+The following components use the MIT license or its MIT option. Shared permission and warranty text appears once per group. Rust refers to the [Rust 1.100.1 runtime](https://github.com/rust-lang/rust/tree/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library).
+
+- adler2-2.0.1
+- bincode-2.0.1 · Copyright (c) 2014 Ty Overby
+- bitflags-2.13.2 · Copyright (c) 2014 The Rust Project Developers
+- cfg-if-1.0.5 · Copyright (c) 2014 Alex Crichton
+- chacha20-0.10.2 · Copyright (c) 2019-2026 The RustCrypto Project Developers
+- cpufeatures-0.3.2 · Copyright (c) 2020-2026 The RustCrypto Project Developers
+- crc32fast-1.5.6 · Copyright (c) 2018 Sam Rijs, Alex Crichton and contributors
+- dirs-6.0.0 · Copyright (c) 2018-2019 dirs-rs contributors
+- dirs-sys-0.5.0 · Copyright (c) 2018-2019 dirs-rs contributors
+- flate2-1.1.11 · Copyright (c) 2014-2026 Alex Crichton
+- getrandom-0.4.4 · Copyright (c) 2018-2026 The rust-random Project Developers · Copyright (c) 2014 The Rust Project Developers
+- miniz_oxide-0.9.1 · Copyright 2013-2014 RAD Game Tools and Valve Software · Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC · Copyright (c) 2017 Frommi · Copyright (c) 2017-2024 oyvindln
+- num-traits-0.2.19 · Copyright (c) 2014 The Rust Project Developers
+- pin-project-lite-0.2.19
+- proc-macro2-1.0.112
+- quote-1.0.47
+- rand_core-0.10.1 · Copyright (c) 2018-2026 The Rand Project Developers
+- rand-0.10.5 · Copyright 2018 Developers of the Rand project · Copyright (c) 2014 The Rust Project Developers
+- rmp-0.8.15 · Copyright (c) 2017 Evgeny Safronov
+- rmp-serde-1.3.1 · Copyright (c) 2017 Evgeny Safronov
+- Rust-1.100.1 · Copyright (c) The Rust Project Contributors
+- serde_bytes-0.11.19
+- serde_core-1.0.230
+- serde_derive-1.0.230
+- serde-1.0.230
+- simd-adler32-0.3.10 · Copyright (c) [2021] [Marvin Countryman]
+- syn-3.0.10
+- tetanes-core-1.0.0 · Copyright (c) 2021 Luke Petherbridge <me@lukeworks.tech>
+- thiserror-2.0.24
+- thiserror-impl-2.0.24
+- tracing-0.1.45 · Copyright (c) 2019 Tokio Contributors
+- tracing-core-0.1.37 · Copyright (c) 2019 Tokio Contributors
+- unicode-ident-1.0.27
+- unty-0.0.4 · Copyright (c) 2023 Bincode
+
+~~~text
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
+- windows-link-0.101.0 · Copyright (c) Microsoft Corporation.
+- windows-sys-0.101.0 · Copyright (c) Microsoft Corporation.
+
+~~~text
+Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE
+~~~
+
+### Unicode data for unicode-ident 1.0.27
+
+~~~text
+UNICODE LICENSE V3
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright © 1991-2023 Unicode, Inc.
+
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the "Data Files") or
+software and any associated documentation (the "Software") to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.
+~~~
