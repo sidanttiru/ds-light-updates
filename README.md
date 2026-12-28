@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 5.0.0**
+**Latest signed update · 5.1.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.0.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.1.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
@@ -53,6 +53,7 @@ On Windows x64, press **F7** in the library to switch systems. Included engines 
 | System | Windows x64 engine | Gameplay controls | Progress |
 | --- | --- | --- | --- |
 | Nintendo DS | melonDS DS, included | Keyboard or gamepad, mouse or mapped stylus | In-game saves, resume and slots |
+| Nintendo DSi Home | DS and DSi-enhanced cards in **DS mode** with melonDS DS | Same controls as DS | Same game entries, saves and slots as DS |
 | Nintendo 3DS | Azahar, included with optional CPU warm-up | Keyboard or gamepad, mouse or mapped stylus, supported motion sensors | In-game saves, resume and slots |
 | Game Boy | SameBoy, included | Keyboard or gamepad | Cartridge saves and suspend |
 | Game Boy Color | SameBoy, included | Keyboard or gamepad | Cartridge saves and suspend |
@@ -63,6 +64,12 @@ On Windows x64, press **F7** in the library to switch systems. Included engines 
 | Dreamcast | Flycast, optional | Keyboard or gamepad | Shared VMU A1 per player |
 | GameCube | Dolphin, optional | Keyboard or up to four gamepads | Regional memory cards |
 | Wii | Dolphin, optional | Keyboard, mouse, gamepad or compatible Wii Remote, up to two players | Wii disc saves |
+
+**Home theme** — Choose **Settings → Appearance & access → Home theme → Dark** for all Windows console homes. Wii also has a **Home theme** button in **Wii settings**. Both controls change the same setting for this player. Dreamcast has a separate override. Choose **Follow home** there to use the shared theme.
+
+**DSi Home** — Use the software strip to browse your DS library. Native DSi mode, DSi-only cards and DSiWare are unavailable in this release. No DSi system files are needed to play in DS mode.
+
+**Dreamcast archives** — Select a ZIP or 7z with **Add disc**. DS Light extracts the game beside the archive, shows progress and keeps the original. To choose a destination each time, open **Dreamcast → Settings → Extract archives**.
 
 **Apple Silicon preview 3.2.2** requires macOS 14 or later. It includes melonDS DS for Nintendo DS and Azahar with Metal graphics for Nintendo 3DS. Both support keyboard, gamepad, a mouse or trackpad for touch, in-game saves and session resume. Use **Help → Controls** for shortcuts. Replace the app manually to update. The other systems above are Windows-only.
 
