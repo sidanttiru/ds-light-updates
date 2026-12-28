@@ -24,6 +24,10 @@ The public update contains the host, documentation, notices and signed manifest.
 
 The Windows starter ZIP includes third-party engine sources and build notes under `Engine sources`. The regular desktop install copies only the runtime and its notices. The optional engine is distributed separately under its own tag on the public update feed.
 
+## Optional Virtual Boy engine
+
+[Beetle VB 1.31.0](https://github.com/libretro/beetle-vb-libretro/tree/3d8052cfee21bf3987545edc684c37f150155d4f) is an optional, unmodified Libretro Windows x64 build of the Mednafen Virtual Boy core. [Download the exact engine, source, license and build notes](https://github.com/sidanttiru/ds-light-updates/tree/beetle-vb-cfa4432d0d8689c5ae9e8bde9eb6d6e431d63c983e61bf28c5a65c268bba5847). The original Libretro ZIP has SHA-256 `cfa4432d0d8689c5ae9e8bde9eb6d6e431d63c983e61bf28c5a65c268bba5847`. Installation is opt-in. The starter and updater do not bundle the core.
+
 ## Optional Nintendo 64 application
 
 Windows users can install a separate copy of [RetroArch 1.22.2](https://github.com/libretro/RetroArch/tree/69a4f0ea1e8aaf442ae4858f2e7f2b31a1776576) and [Mupen64Plus-Next 2.8](https://github.com/libretro/mupen64plus-libretro-nx/tree/680e033fc8ed1a49df7b156d97164e0050ee13bc) from the [Libretro Windows x64 archives](https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/). These are optional upstream programs. DS Light launches RetroArch separately and does not include these downloads in the installer or updates. Follow the project links for sources, build instructions, contributor credits and license terms.
