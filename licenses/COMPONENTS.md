@@ -24,6 +24,10 @@ The public update contains the host, documentation, notices and signed manifest.
 
 The Windows starter ZIP includes third-party engine sources and build notes under `Engine sources`. The regular desktop install copies only the runtime and its notices. The optional engine is distributed separately under its own tag on the public update feed.
 
+## Optional Pokémon mini engine
+
+[PokeMini](https://github.com/libretro/PokeMini/tree/132111b76343559860532a1ccc094f93f1ed5650) © 2014 JustBurn and contributors. The [separate v0.60 r1 release](https://github.com/sidanttiru/ds-light-updates/tree/pokemini-bf3a7fd10cbc105ca3b195c6319ed267e530a737376f1b989f05e3c641d4dc74) contains the engine, corresponding modified source, free BIOS, build instructions, credits and GNU GPL version 3 text. Distributed under GPL v3 or later. Changes by DS Light on 2026-12-27 add direct EEPROM access, explicit power-off and clock synchronization, and select the included free BIOS. The engine is installed on request.
+
 ## Optional Virtual Boy engine
 
 [Beetle VB 1.31.0](https://github.com/libretro/beetle-vb-libretro/tree/3d8052cfee21bf3987545edc684c37f150155d4f) is an optional, unmodified Libretro Windows x64 build of the Mednafen Virtual Boy core. [Download the exact engine, source, license and build notes](https://github.com/sidanttiru/ds-light-updates/tree/beetle-vb-cfa4432d0d8689c5ae9e8bde9eb6d6e431d63c983e61bf28c5a65c268bba5847). The original Libretro ZIP has SHA-256 `cfa4432d0d8689c5ae9e8bde9eb6d6e431d63c983e61bf28c5a65c268bba5847`. Installation is opt-in. The starter and updater do not bundle the core.
