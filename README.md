@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 5.2.0**
+**Latest signed update · 5.3.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.2.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.3.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
@@ -24,6 +24,10 @@ verifies the 29.3 MiB download before installation. Use **Off** to disable it.
 The [Azahar engine and corresponding source](https://github.com/sidanttiru/ds-light-updates/tree/azahar-e1484b9a42cd18824294f284e9c7b670b4da6dfb972e3f50e28f956a20fe71f4)
 are available under a separate tag. GitHub's Download ZIP option does not
 install the emulator.
+
+Choose **F7 → Pokémon mini → Settings → Install** for .min cartridges.
+The optional [PokeMini r1 engine, source and license](https://github.com/sidanttiru/ds-light-updates/tree/pokemini-bf3a7fd10cbc105ca3b195c6319ed267e530a737376f1b989f05e3c641d4dc74)
+are distributed together on a separate tag.
 
 Press **F7** and choose **Virtual Boy** for VB and VBOY cartridges.
 Open **Settings** on that home to install the optional 173 KiB download.
@@ -65,11 +69,14 @@ On Windows x64, press **F7** in the library to switch systems. Included engines 
 | Game Boy Advance | mGBA, included | Keyboard or gamepad, supported tilt and light controls | Cartridge saves and suspend |
 | NES / Famicom | TetaNES, included | Keyboard or gamepads, up to two players | Cartridge saves and suspend |
 | SNES / Super Famicom | Snes9x 1.63, included for personal, non-commercial use | Keyboard or gamepads, up to two players | Cartridge saves and suspend |
+| Pokémon mini | PokeMini v0.60 r1, optional | Shake with a button or opt into controller motion | Per-player EEPROM and suspend |
 | Virtual Boy | Beetle VB 1.31.0, optional | Independent left and right directional pads on one gamepad or keyboard | Cartridge saves and suspend |
 | Nintendo 64 | RetroArch and Mupen64Plus-Next, optional | Keyboard or up to four gamepads | Cartridge saves and Controller Paks |
 | Dreamcast | Flycast, optional | Keyboard or gamepad | Shared VMU A1 per player |
 | GameCube | Dolphin, optional | Keyboard or up to four gamepads | Regional memory cards |
 | Wii | Dolphin, optional | Keyboard, mouse, gamepad or compatible Wii Remote, up to two players | Wii disc saves |
+
+**Pokémon mini** — Open **F7 → Pokémon mini → Settings → Install**, then add an extracted `.min` cartridge. Tap **L1** or **Q** to shake. Screen shake and controller rumble have separate switches.
 
 **Virtual Boy** — Press **F7 → Virtual Boy**, open **Settings** and choose **Install**. Single view uses grayscale and works on a standard screen. Switch to side by side or red/cyan in the same menu or while paused.
 
