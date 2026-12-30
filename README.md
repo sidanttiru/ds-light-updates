@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 5.8.0**
+**Latest signed update · 5.9.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.8.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.9.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
@@ -85,6 +85,8 @@ On Windows x64, press **F7** in the library to switch systems. Included engines 
 **Switch Home** — Press **F7 → Switch**. Browse the shelf with Left and Right. Press Down for All Software, Controllers, Save Data, Settings and Add game. **F8** opens or closes All Software, **F9** changes the sort order and **Ctrl+F** searches. Press **F6** for Details. On DualSense use Square for the grid, Triangle for Details and click the left stick to search. Back clears a search or returns from the grid first. Your view and selection are saved separately for each player. The menu uses local covers or embedded icons when available.
 
 **Switch homebrew** — Choose **Add game** on Switch Home or **Open game** in All games and select a trusted, extracted `.nro` with embedded application metadata. Open **Set up engine** and choose your local original Eden 0.2.1 Windows x64 ZIP or its `eden.exe`. DS Light verifies the file for this player. No engine is bundled or downloaded. Each player can import or remove a copy separately. A new supported engine version will require a new DS Light verification.
+
+**Switch repair** — Use a Vulkan-capable graphics driver and Microsoft's [Visual C++ v14 x64 runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). Close Eden and allow at least 54 MiB of free space on the player drive. If DS Light detects a changed engine, choose **Repair engine → Repair from file** and select the original ZIP or executable. DS Light verifies the replacement and keeps a damaged copy separately. Existing saves stay in place. If Windows cannot open the ZIP, select the original extracted `eden.exe`.
 
 Open **Game profile** in Details to choose Handheld or Docked for the next launch. The mode is saved per game and player. Both modes start with Vulkan at native 1× and VSync on. A game chooses its own internal resolution and target frame rate. Changing the mode in Eden affects the current session.
 
