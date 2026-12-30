@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 5.7.0**
+**Latest signed update · 5.8.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.7.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.8.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
@@ -86,12 +86,16 @@ On Windows x64, press **F7** in the library to switch systems. Included engines 
 
 **Switch homebrew** — Choose **Add game** on Switch Home or **Open game** in All games and select a trusted, extracted `.nro` with embedded application metadata. Open **Set up engine** and choose your local original Eden 0.2.1 Windows x64 ZIP or its `eden.exe`. DS Light verifies the file for this player. No engine is bundled or downloaded. Each player can import or remove a copy separately. A new supported engine version will require a new DS Light verification.
 
-Open **Controllers** on Switch Home or **Controls** in Details to check the exact buttons for this player. Connect one standard DualSense before starting. **Auto input** uses it as a Pro Controller when recognized. Otherwise the guide shows keyboard controls. Choose **Keyboard only** to use the pad just for the library. You can swap the face buttons, edit bindings and set the trigger point to 50% or 75%. Motion and vibration are off. Hardware support is experimental.
+Open **Game profile** in Details to choose Handheld or Docked for the next launch. The mode is saved per game and player. Both modes start with Vulkan at native 1× and VSync on. A game chooses its own internal resolution and target frame rate. Changing the mode in Eden affects the current session.
+
+After you close a game, **Game profile** compares the median guest startup time and peak memory use from up to five recent launches in each mode. Guest startup ends when the engine confirms the game is running. Memory includes the whole Eden process. Changing builds or display drivers starts a new comparison. **Reset measurements** clears both modes for this game and player. Your game, saves, preferred mode and play time stay in place.
+
+Open **Controllers** on Switch Home or **Controls & shortcuts** in Details to check the exact buttons for this player. Connect one standard DualSense before starting. **Auto input** uses it as a Pro Controller when recognized. Otherwise the guide shows keyboard controls. Choose **Keyboard only** to use the pad just for the library. You can swap the face buttons, edit bindings and set the trigger point to 50% or 75%. Motion and vibration are off. Hardware support is experimental.
 
 Choose **Play**, release all controls and dismiss the optional setup prompt in Eden if it appears. The library steps aside while Eden runs the game. Save inside the game before exiting. The status bar has volume and display controls for this session.
 
-- With default DualSense bindings, click the **touchpad** to pause. While paused, hold **Create + L1**, then press **△** for louder, **×** for quieter, **□** to mute, **○** for fullscreen, **R1** to change display mode or **Options** to exit. Release the buttons before clicking the touchpad to resume. Confirm exit to return to the library.
-- On the keyboard use **F4** to pause, **=** or **−** for volume, **Ctrl+M** to mute, **F11** for fullscreen, **F10** to change display mode and **Ctrl+Q** to exit. **C**, **X**, **V**, **Z** act as A, B, X, Y by default. Use **WASD** and **IJKL** for the sticks.
+- With default DualSense bindings, click the **touchpad** to pause. While paused, hold **Create + L1**, then press **△** for louder, **×** for quieter, **□** to mute, **○** for fullscreen, **R1** to change display mode or **Options** to exit. Release the buttons before clicking the touchpad to resume. The controller exit shortcut closes Eden directly. For a two-step exit use the keyboard sequence below.
+- On the keyboard use **F4** to pause, **=** or **−** for volume, **Ctrl+M** to mute, **F11** for fullscreen, **F10** to change display mode. To leave, save in the game, press **F5** and confirm Stop. Wait for Eden’s library, then use **Ctrl+Q** or close the window. Eden occasionally reported an error on exit in testing, including once after Stop. If that happens, reopen the game and check your last in-game save. **C**, **X**, **V**, **Z** act as A, B, X, Y by default. Use **WASD** and **IJKL** for the sticks.
 
 Use **Locate file** to reconnect a moved copy. A different build gets separate progress. Use **Back up saves** while the game is closed. A restored player needs a new local engine import. Save states, encrypted or retail packages, updates, add-ons and online play are unavailable for Switch. The original test homebrew passed on Windows with a GeForce RTX 3060. Compatibility varies by title and GPU.
 
