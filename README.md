@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 5.3.1**
+**Latest signed update · 5.4.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.3.1/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.4.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
@@ -24,6 +24,10 @@ verifies the 29.3 MiB download before installation. Use **Off** to disable it.
 The [Azahar engine and corresponding source](https://github.com/sidanttiru/ds-light-updates/tree/azahar-e549c447ceb4a15f8cfe8141933163df17a0ca75c8ac4d898173e25d1bdf10e9)
 are available under a separate tag. GitHub's Download ZIP option does not
 install the emulator.
+
+Choose **F7 → Wii U**, then **F6 → Install engine**. Add a playable WUA with **F8**.
+The optional [ParaLLEl-GX2 r1 engine, source and notices](https://github.com/sidanttiru/ds-light-updates/tree/parallel-gx2-r1-01f3d298e36a4d1811d235b527418ff6e9613efd4cf687a72b3dd580d3ae57fc)
+are published separately. First visits can pause while shaders compile.
 
 Choose **F7 → Pokémon mini → Settings → Install** for .min cartridges.
 The optional [PokeMini r1 engine, source and license](https://github.com/sidanttiru/ds-light-updates/tree/pokemini-bf3a7fd10cbc105ca3b195c6319ed267e530a737376f1b989f05e3c641d4dc74)
@@ -75,6 +79,9 @@ On Windows x64, press **F7** in the library to switch systems. Included engines 
 | Dreamcast | Flycast, optional | Keyboard or gamepad | Shared VMU A1 per player |
 | GameCube | Dolphin, optional | Keyboard or up to four gamepads | Regional memory cards |
 | Wii | Dolphin, optional | Keyboard, mouse, gamepad or compatible Wii Remote, up to two players | Wii disc saves |
+| Wii U | [ParaLLEl-GX2 r1](https://github.com/sidanttiru/ds-light-updates/tree/parallel-gx2-r1-01f3d298e36a4d1811d235b527418ff6e9613efd4cf687a72b3dd580d3ae57fc), optional | TV and GamePad in one window, touch, gamepad and on-screen keyboard | Per-player in-game saves |
+
+**Wii U** — Choose **F7 → Wii U**, press **F6** and select **Install engine**. Use **F8** to add a ready-to-play WUA. WUD and WUX discs can be added in place, but some need additional data and may not launch. Originals stay unchanged. In supported games, type on the physical keyboard and press **Enter**, or use the D-pad and **×** to enter characters and **Options** to finish. Press the DualSense touchpad to pause. Save in the game before returning to the library. New shaders can cause brief pauses, especially on the first visit. Tested on a GeForce RTX 3060.
 
 **Pokémon mini** — Open **F7 → Pokémon mini → Settings → Install**, then add an extracted `.min` cartridge. Tap **L1** or **Q** to shake. Screen shake and controller rumble have separate switches.
 
