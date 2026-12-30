@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 5.5.0**
+**Latest signed update · 5.6.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.5.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.6.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
@@ -82,7 +82,9 @@ On Windows x64, press **F7** in the library to switch systems. Included engines 
 | Wii U | [ParaLLEl-GX2 r1](https://github.com/sidanttiru/ds-light-updates/tree/parallel-gx2-r1-01f3d298e36a4d1811d235b527418ff6e9613efd4cf687a72b3dd580d3ae57fc), optional | TV and GamePad in one window, touch, gamepad and on-screen keyboard | Per-player in-game saves |
 | Switch homebrew | Eden Qt 0.2.1, local Windows x64 copy with Vulkan | Engine keyboard controls, Handheld and Docked modes | Separate in-game saves per player and homebrew build |
 
-**Switch homebrew** — In **All games**, choose **Open game** and select a trusted, extracted `.nro` with embedded application metadata. Open **Set up engine** and choose your local original Eden 0.2.1 Windows x64 ZIP or its `eden.exe`. DS Light verifies the file for this player. No engine is bundled or downloaded. Each player can import or remove a copy separately. A new supported engine version will require a new DS Light verification.
+**Switch Home** — Press **F7 → Switch**. Browse the shelf with Left and Right. Press Down for All Software, Controllers, Save Data, Settings and Add game. **F8** opens or closes All Software, **F9** changes the sort order and **Ctrl+F** searches. Press **F6** for Details. On DualSense use Square for the grid, Triangle for Details and click the left stick to search. Back clears a search or returns from the grid first. Your view and selection are saved separately for each player. The menu uses local covers or embedded icons when available.
+
+**Switch homebrew** — Choose **Add game** on Switch Home or **Open game** in All games and select a trusted, extracted `.nro` with embedded application metadata. Open **Set up engine** and choose your local original Eden 0.2.1 Windows x64 ZIP or its `eden.exe`. DS Light verifies the file for this player. No engine is bundled or downloaded. Each player can import or remove a copy separately. A new supported engine version will require a new DS Light verification.
 
 Choose **Play**. Eden opens its own window. For homebrew, dismiss the optional setup prompt if it appears. Use **F4** to pause or resume and **F11** for fullscreen. Save inside the game, close the game window and confirm the exit to return to your library. The game's audio and controls belong to Eden while it is running.
 
