@@ -1,6 +1,6 @@
 # DS Light for Windows
 
-**Latest signed update · 5.9.0**
+**Latest signed update · 6.0.0**
 
 [Download DS Light Setup for Windows x64](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/heads/install/windows/DS-Light-Setup.exe) · [Verification, notices and engine sources](https://github.com/sidanttiru/ds-light-updates/tree/install)
 
@@ -14,7 +14,7 @@ Open the installed DS Light app and choose **Settings → Check for updates**.
 When a newer version is available, choose **Prepare update**, then **Restart and install**.
 No GitHub account is required.
 
-For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v5.9.0/DS-Light.dsupdate)
+For offline use, [download the signed update](https://raw.githubusercontent.com/sidanttiru/ds-light-updates/refs/tags/windows-v6.0.0/DS-Light.dsupdate)
 and drop it onto the installed library. This file requires DS Light 1.1.1 or later
 with the matching runtime. For an earlier release, use DS Light Setup.
 
@@ -82,7 +82,7 @@ On Windows x64, press **F7** in the library to switch systems. Included engines 
 | Wii U | [ParaLLEl-GX2 r1](https://github.com/sidanttiru/ds-light-updates/tree/parallel-gx2-r1-01f3d298e36a4d1811d235b527418ff6e9613efd4cf687a72b3dd580d3ae57fc), optional | TV and GamePad in one window, touch, gamepad and on-screen keyboard | Per-player in-game saves |
 | Switch homebrew | Eden Qt 0.2.1, local Windows x64 copy with Vulkan | Keyboard or one standard DualSense, Handheld and Docked modes | Separate in-game saves per player and homebrew build |
 
-**Switch Home** — Press **F7 → Switch**. Browse the shelf with Left and Right. Press Down for All Software, Controllers, Save Data, Settings and Add game. **F8** opens or closes All Software, **F9** changes the sort order and **Ctrl+F** searches. Press **F6** for Details. On DualSense use Square for the grid, Triangle for Details and click the left stick to search. Back clears a search or returns from the grid first. Your view and selection are saved separately for each player. The menu uses local covers or embedded icons when available.
+**Switch Home** — Press **F7 → Switch**. Browse the shelf with Left and Right. Press Down for All Software, Controllers, Save Data, Settings and Add game. **F8** opens or closes All Software, **F9** changes the sort order and **Ctrl+F** searches. Press **F6** for Details. On DualSense press **□ (Square)** for the grid, **△ (Triangle)** for Details and **L3** (click the left stick) to search. Back clears a search or returns from the grid first. Your view and selection are saved separately for each player. The menu uses local covers or embedded icons when available.
 
 **Switch homebrew** — Choose **Add game** on Switch Home or **Open game** in All games and select a trusted, extracted `.nro` with embedded application metadata. Open **Set up engine** and choose your local original Eden 0.2.1 Windows x64 ZIP or its `eden.exe`. DS Light verifies the file for this player. No engine is bundled or downloaded. Each player can import or remove a copy separately. A new supported engine version will require a new DS Light verification.
 
@@ -101,7 +101,7 @@ Choose **Play**, release all controls and dismiss the optional setup prompt in E
 
 Use **Locate file** to reconnect a moved copy. A different build gets separate progress. Use **Back up saves** while the game is closed. A restored player needs a new local engine import. Save states, encrypted or retail packages, updates, add-ons and online play are unavailable for Switch. The original test homebrew passed on Windows with a GeForce RTX 3060. Compatibility varies by title and GPU.
 
-**Wii U** — Choose **F7 → Wii U**, press **F6** and select **Install engine**. Use **F8** to add a ready-to-play WUA. WUD and WUX discs can be added in place, but some need additional data and may not launch. Originals stay unchanged. In supported games, type on the physical keyboard and press **Enter**, or use the D-pad and **×** to enter characters and **Options** to finish. Press the DualSense touchpad to pause. Save in the game before returning to the library. New shaders can cause brief pauses, especially on the first visit. Tested on a GeForce RTX 3060.
+**Wii U** — Choose **F7 → Wii U**, press **F6** and select **Install engine**. Use **F8** to add a ready-to-play WUA. WUD and WUX discs can be added in place, but some need additional data and may not launch. Originals stay unchanged. If a drive is disconnected, reconnect it or choose **Locate** and select the original file. DS Light verifies the copy before you can press **Play**. In supported games, type on the physical keyboard and press **Enter**, or use the D-pad and **×** to enter characters and **Options** to finish. Press the DualSense touchpad to pause. Save in the game before returning to the library. New shaders can cause brief pauses, especially on the first visit. Tested on a GeForce RTX 3060.
 
 **Pokémon mini** — Open **F7 → Pokémon mini → Settings → Install**, then add an extracted `.min` cartridge. Tap **L1** or **Q** to shake. Screen shake and controller rumble have separate switches.
 
@@ -116,3 +116,17 @@ Use **Locate file** to reconnect a moved copy. A different build gets separate p
 **Apple Silicon preview 3.2.2** requires macOS 14 or later. It includes melonDS DS for Nintendo DS and Azahar with Metal graphics for Nintendo 3DS. Both support keyboard, gamepad, a mouse or trackpad for touch, in-game saves and session resume. Use **Help → Controls** for shortcuts. Replace the app manually to update. The other systems above are Windows-only.
 
 Bring compatible games of your own. Save in-game before switching engines or versions. Game compatibility, rumble, motion, physical controllers and audio output depend on the game and hardware. Automated tests use diagnostic games and simulated controllers. They do not certify every title or device.
+
+### Windows performance and limits
+
+We tested on one Windows 11 PC with a Ryzen 7 5800 and a GeForce RTX 3060. These are measurements from hidden windows with silent output. Results vary by game, driver and hardware.
+
+| Test | What we measured | What to expect |
+| --- | --- | --- |
+| Browsing | With 1,000 games, 95% of grid moves took at most 3.1 ms in three dedicated runs, down from 15.4–15.7 ms in 5.9.0. With 1,160 games across 17 homes, 95% of repeat home changes took at most 16.5 ms. | The grid took up to 3.4 ms at the same percentile when paced at 60 Hz. Home changes took up to 17.6 ms at the 95th percentile with other work running. Controller and monitor latency come on top of these times. |
+| Menu music | With the visualizer off, we saw no redraws over 34 one-minute visits. Peak use stayed below 0.37% of one logical CPU. | Turn off the visualizer for the lowest idle cost. |
+| DS and 3DS | A DS and a 3DS test each averaged 59.82 fps over 10 minutes, with no unfilled audio requests on this build. | Heavy background work, new shaders and fast-forward can still cause slowdowns or audio gaps. |
+| Wii U | One game paused for about 4 seconds on first shader compilation. Its early peak fell to 0.12–0.17 seconds on repeat visits. | Initial loads can hitch. Short audio interruptions can still occur later. |
+| Switch homebrew | Original 30 and 60 fps graphics tests in both modes ran within 0.02% of standalone Eden on repeat visits. The first draw took 0.26–0.32 seconds. A separate 10-minute audio comparison found no gaps. | Requires a verified local engine and Vulkan at 1×. Eden used over 4 GiB of RAM in these tests and logged graphics warnings. Retail games are unsupported. |
+
+We did not test integrated graphics, physical audio output or a physical controller for this release. Automated controls use simulated input. Physical DualSense support for Switch remains experimental.
